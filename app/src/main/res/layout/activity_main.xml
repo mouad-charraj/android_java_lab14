@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_mouad">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/signature_mouad"
+            android:textAlignment="center"
+            android:textColor="@color/purple_mouad"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etName_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_name_mouad"
+            android:textColor="@color/text_mouad"
+            android:importantForAutofill="no"
+            android:inputType="textPersonName" />
+
+        <Spinner
+            android:id="@+id/spLang_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/theme_dark_mouad"
+                android:textColor="@color/text_mouad" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swDark_mouad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etToken_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_token_mouad"
+            android:inputType="textPassword"
+            android:textColor="@color/text_mouad"
+            android:importantForAutofill="no" />
+
+        <Button
+            android:id="@+id/btnSavePrefs_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_save_prefs_mouad"
+            android:backgroundTint="@color/purple_mouad"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnLoadPrefs_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_load_prefs_mouad"
+            android:backgroundTint="@color/purple_dark_mouad" />
+
+        <Button
+            android:id="@+id/btnSaveJson_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_save_json_mouad"
+            android:backgroundTint="@color/teal_mouad" />
+
+        <Button
+            android:id="@+id/btnLoadJson_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_load_json_mouad"
+            android:backgroundTint="@color/teal_mouad" />
+
+        <Button
+            android:id="@+id/btnExport_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_export_mouad"
+            android:backgroundTint="@color/purple_mouad" />
+
+        <Button
+            android:id="@+id/btnClear_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_clear_mouad"
+            android:backgroundTint="@color/accent_mouad" />
+
+        <TextView
+            android:id="@+id/tvResult_mouad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp"
+            android:textSize="14sp"
+            android:textColor="@color/text_mouad" />
+
+    </LinearLayout>
+</ScrollView>

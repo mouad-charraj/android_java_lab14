@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Lab14 Secure Storage - Mouad</string>
+    <string name="signature_mouad">Réalisé par CHARRAJ Mouad aka ZERO-XR7</string>
+    <string name="hint_name_mouad">Nom utilisateur</string>
+    <string name="hint_token_mouad">Token (stockage chiffré)</string>
+    <string name="btn_save_prefs_mouad">Sauvegarder prefs</string>
+    <string name="btn_load_prefs_mouad">Charger prefs</string>
+    <string name="btn_save_json_mouad">Sauvegarder JSON</string>
+    <string name="btn_load_json_mouad">Charger JSON</string>
+    <string name="btn_export_mouad">Exporter (Externe)</string>
+    <string name="btn_clear_mouad">Tout effacer</string>
+    <string name="theme_dark_mouad">Thème sombre</string>
+</resources>
